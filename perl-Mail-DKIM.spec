@@ -3,10 +3,10 @@
 Summary:	Implements DomainKeys Identified Mail (DKIM)
 Name:		perl-%{modname}
 Version:	1.20261116
-Release:	1
+Release:	2
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{modname}
+Url:		https://metacpan.org/dist/Mail-DKIM
 Source0:	https://cpan.metacpan.org/authors/id/M/MB/MBRADSHAW/Mail-DKIM-%{version}.tar.gz
 BuildArch:	noarch
 BuildRequires:	make
